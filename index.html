@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK" data-font-size="large">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="世界小探險家3D" />
+  <meta name="theme-color" content="#0a1634" />
+  <title>🌍 世界小探險家・3D 地球儀遊戲</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Top Floating Header Bar -->
+    <header class="top-hud">
+      <div class="brand-pill">
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="開啟七大洲與地點列表">🗺️ 七大洲</button>
+        <span class="brand-logo">🌍</span>
+        <div class="brand-text">
+          <h1>世界小探險家 <span class="tag-3d">3D</span></h1>
+          <p>先選七大洲・點擊國家城市鄉鎮・由香港出發環遊世界！</p>
+        </div>
+      </div>
+
+      <div class="hud-actions">
+        <button class="tool-pill-btn" id="font-size-btn" title="切換文字大小">🔠 字體：大</button>
+        <button class="tool-pill-btn explore-btn" id="open-explore-btn" title="看圖片探索動物、美食與奇蹟">🖼️ 圖片探索</button>
+        <div class="passport-badge" id="passport-badge" title="點擊越多地方，收集越多護照印章！">
+          <span>📘 護照</span>
+          <strong id="passport-count">1 / 37</strong>
+        </div>
+        <button class="sfx-toggle-btn" id="sfx-toggle-btn" title="開關音效">🔊 音效</button>
+        <button class="quiz-launch-btn" id="open-quiz-btn">
+          <span>🎮 小遊戲考考你</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Primary Classification Strip: THE 7 CONTINENTS (七大洲作最開初的分類!) -->
+    <nav class="continents-bar" id="continents-bar" aria-label="七大洲主分類">
+      <button class="cont-tab active" data-continent="all">🌍 七大洲總覽</button>
+      <button class="cont-tab" data-continent="亞洲">🐼 亞洲</button>
+      <button class="cont-tab" data-continent="歐洲">🏰 歐洲</button>
+      <button class="cont-tab" data-continent="北美洲">🗽 北美洲</button>
+      <button class="cont-tab" data-continent="南美洲">🦜 南美洲</button>
+      <button class="cont-tab" data-continent="非洲">🦒 非洲</button>
+      <button class="cont-tab" data-continent="大洋洲">🦘 大洋洲</button>
+      <button class="cont-tab" data-continent="南極洲">🐧 南極洲</button>
+    </nav>
+
+    <!-- Main Interactive Stage -->
+    <main class="stage-layout">
+      <!-- Left Explorer Sidebar: Starts with 7 Continents Cards -> Drill into Countries/Cities/Towns -->
+      <aside class="explorer-dock" id="explorer-dock">
+        <div class="dock-header">
+          <div class="dock-title-row">
+            <span class="dock-heading" id="dock-heading">🌏 先選七大洲開始探險</span>
+            <button class="dock-back-btn hidden" id="dock-back-btn">⬅️ 七大洲</button>
+            <button class="dock-close-mobile" id="dock-close-mobile" aria-label="關閉選單">✕</button>
+          </div>
+          <div class="search-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="place-search" placeholder="搜尋國家、城市、鄉鎮或動物..." autocomplete="off" />
+          </div>
+          <div class="sub-type-filters" id="sub-type-filters" role="group" aria-label="地點類型篩選">
+            <button class="filter-pill active" data-type="all">✨ 全部</button>
+            <button class="filter-pill" data-type="country">🏳️ 國家</button>
+            <button class="filter-pill" data-type="city">🏙️ 城市</button>
+            <button class="filter-pill" data-type="town">🏡 鄉鎮</button>
+          </div>
+        </div>
+        <div class="place-list" id="place-list"></div>
+      </aside>
+
+      <!-- Center 3D WebGL Globe Stage -->
+      <section class="globe-stage" id="globe-stage">
+        <div class="globe-hint-banner" id="globe-hint-banner">
+          👆 手指或滑鼠拖曳轉動 3D 地球・兩指縮放・點擊國旗圓點認識世界！
+        </div>
+
+        <!-- Live Journey Progress HUD (Plays ONCE per click!) -->
+        <div class="journey-banner hidden" id="journey-banner">
+          <div class="journey-route-title" id="journey-route-title">🏠 香港 ✈️ 日本</div>
+          <div class="journey-bar-track">
+            <div class="journey-bar-fill" id="journey-bar-fill"></div>
+          </div>
+          <div class="journey-meta">
+            <span id="journey-distance-live">距離：0 公里</span>
+            <span id="journey-time-live">所需時間：--</span>
+            <div class="journey-btn-group">
+              <button class="journey-replay-btn hidden" id="journey-replay-btn">🔄 再飛一次</button>
+              <button class="journey-stop-btn" id="journey-stop-btn">✕ 關閉</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Globe Controls Bottom Bar -->
+        <div class="globe-controls">
+          <button class="ctrl-btn" id="btn-home-hk" title="飛回出發地：香港">🏠 回香港</button>
+          <button class="ctrl-btn" id="btn-zoom-in" title="放大地球">➕ 放大</button>
+          <button class="ctrl-btn" id="btn-zoom-out" title="縮小地球">➖ 縮小</button>
+          <button class="ctrl-btn active" id="btn-auto-spin" title="自動旋轉">🔄 自轉</button>
+          <button class="ctrl-btn active" id="btn-clouds" title="開關白雲">☁️ 白雲</button>
+          <button class="ctrl-btn" id="btn-random" title="隨機帶我去一個地方！">🎲 隨機探險</button>
+        </div>
+
+        <!-- Hover Tooltip -->
+        <div class="globe-tooltip hidden" id="globe-tooltip"></div>
+      </section>
+
+      <!-- Right Place Information, Picture Gallery & HK Travel Panel -->
+      <aside class="info-drawer" id="info-drawer">
+        <div class="info-scroll" id="info-content">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </aside>
+    </main>
+
+    <!-- Picture Exploration Modal (更多圖片探索：動物王國、著名奇蹟、世界美食、童話鄉鎮) -->
+    <div class="explore-modal hidden" id="explore-modal" role="dialog" aria-modal="true" aria-label="趣味圖片探索館">
+      <div class="explore-card">
+        <div class="explore-header">
+          <div>
+            <h2>🖼️ 趣味圖片探索館</h2>
+            <p>按任何一張公仔圖片，立即坐飛機去 3D 地球儀探訪它！</p>
+          </div>
+          <button class="quiz-close-btn" id="explore-close-btn" title="關閉探索館">✕</button>
+        </div>
+        <div class="explore-tabs" id="explore-tabs">
+          <button class="exp-tab active" data-theme="animals">🐾 世界可愛動物</button>
+          <button class="exp-tab" data-theme="wonders">🏰 著名地標奇蹟</button>
+          <button class="exp-tab" data-theme="food">🍜 世界各地美食</button>
+          <button class="exp-tab" data-theme="towns">🏡 童話特色鄉鎮</button>
+        </div>
+        <div class="explore-grid" id="explore-grid"></div>
+      </div>
+    </div>
+
+    <!-- Quiz Mini-Game Modal -->
+    <div class="quiz-modal hidden" id="quiz-modal" role="dialog" aria-modal="true" aria-label="世界知識小遊戲">
+      <div class="confetti-layer" id="confetti-layer"></div>
+      <div class="quiz-card">
+        <div class="quiz-header">
+          <div class="quiz-title-wrap">
+            <span class="quiz-title-icon">🎮</span>
+            <div>
+              <h2>世界知識大挑戰</h2>
+              <span id="quiz-progress-text">第 1 / 8 題</span>
+            </div>
+          </div>
+          <div class="quiz-score-pills">
+            <span class="q-pill star">⭐ <strong id="quiz-score-val">0</strong></span>
+            <span class="q-pill fire">🔥 <strong id="quiz-streak-val">0</strong></span>
+            <button class="quiz-close-btn" id="quiz-close-btn" title="關閉小遊戲">✕</button>
+          </div>
+        </div>
+        <div class="quiz-progress-track">
+          <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+        </div>
+        <div class="quiz-body" id="quiz-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts loaded sequentially for 100% file://, iPad & GitHub Pages compatibility -->
+  <script src="flags.js"></script>
+  <script src="illustrations.js"></script>
+  <script src="world-map-data.js"></script>
+  <script src="places-data.js"></script>
+  <script src="globe-engine.js"></script>
+  <script src="audio.js"></script>
+  <script src="quiz.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
