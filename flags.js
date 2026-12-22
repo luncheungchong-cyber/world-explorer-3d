@@ -317,6 +317,131 @@
     AQ: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
       <rect width="60" height="40" fill="#3A75C4"/>
       <path fill="#FFFFFF" d="M22,12 L27,10 L35,9 L42,13 L44,19 L42,26 L36,30 L28,31 L22,27 L19,22 L15,17 L13,13 L16,12 L19,15 Z"/>
+    </svg>`,
+
+    // 🇹🇼 Taiwan (Red field, Navy canton with 12-ray White Sun)
+    TW: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="40" fill="#FE0000"/>
+      <rect width="30" height="20" fill="#000095"/>
+      <polygon fill="#FFFFFF" points="${starPoints(15, 10, 7.6, 4.0, 12, -90)}"/>
+      <circle cx="15" cy="10" r="4.3" fill="#000095"/>
+      <circle cx="15" cy="10" r="3.6" fill="#FFFFFF"/>
+    </svg>`,
+
+    // 🇲🇾 Malaysia (14 red/white stripes + blue canton + gold crescent & 14-point star)
+    MY: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="40" fill="#FFFFFF"/>
+      <g fill="#CC0001">
+        <rect y="0" width="60" height="2.86"/>
+        <rect y="5.71" width="60" height="2.86"/>
+        <rect y="11.43" width="60" height="2.86"/>
+        <rect y="17.14" width="60" height="2.86"/>
+        <rect y="22.86" width="60" height="2.86"/>
+        <rect y="28.57" width="60" height="2.86"/>
+        <rect y="34.29" width="60" height="2.86"/>
+      </g>
+      <rect width="30" height="22.86" fill="#010066"/>
+      <circle cx="12.2" cy="11.4" r="6.6" fill="#FFCC00"/>
+      <circle cx="14.2" cy="11.4" r="5.8" fill="#010066"/>
+      <polygon fill="#FFCC00" points="${starPoints(20.6, 11.4, 4.9, 2.1, 14, -90)}"/>
+    </svg>`,
+
+    // 🇦🇹 Austria (Red / White / Red)
+    AT: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="13.33" fill="#ED2939"/>
+      <rect y="13.33" width="60" height="13.34" fill="#FFFFFF"/>
+      <rect y="26.67" width="60" height="13.33" fill="#ED2939"/>
+    </svg>`,
+
+    // 🇳🇱 Netherlands (Red / White / Cobalt Blue)
+    NL: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="13.33" fill="#AE1C28"/>
+      <rect y="13.33" width="60" height="13.34" fill="#FFFFFF"/>
+      <rect y="26.67" width="60" height="13.33" fill="#21468B"/>
+    </svg>`,
+
+    // 🇬🇷 Greece (9 blue/white stripes + blue canton with white Greek cross)
+    GR: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="40" fill="#FFFFFF"/>
+      <g fill="#0D5EAF">
+        <rect y="0" width="60" height="4.44"/>
+        <rect y="8.89" width="60" height="4.44"/>
+        <rect y="17.78" width="60" height="4.44"/>
+        <rect y="26.67" width="60" height="4.44"/>
+        <rect y="35.56" width="60" height="4.44"/>
+      </g>
+      <rect width="22.22" height="22.22" fill="#0D5EAF"/>
+      <rect x="8.89" y="0" width="4.44" height="22.22" fill="#FFFFFF"/>
+      <rect x="0" y="8.89" width="22.22" height="4.44" fill="#FFFFFF"/>
+    </svg>`,
+
+    // 🇮🇸 Iceland (Blue + White & Red Nordic Cross)
+    IS: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="40" fill="#02529C"/>
+      <rect x="16" width="9.5" height="40" fill="#FFFFFF"/>
+      <rect y="15.25" width="60" height="9.5" fill="#FFFFFF"/>
+      <rect x="18.3" width="4.9" height="40" fill="#DC1E35"/>
+      <rect y="17.55" width="60" height="4.9" fill="#DC1E35"/>
+    </svg>`,
+
+    // 🇪🇸 Spain (1:2:1 Red/Yellow/Red + Royal Coat of Arms)
+    ES: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="10" fill="#AA151B"/>
+      <rect y="10" width="60" height="20" fill="#F1BF00"/>
+      <rect y="30" width="60" height="10" fill="#AA151B"/>
+      <g transform="translate(20,20)">
+        <rect x="-5.5" y="-4" width="1.8" height="9" fill="#B5BDC4"/>
+        <rect x="3.7" y="-4" width="1.8" height="9" fill="#B5BDC4"/>
+        <path d="M-3.5,-4.5 H3.5 V2.2 A3.5,3.5 0 0,1 -3.5,2.2 Z" fill="#AA151B" stroke="#8C6D00" stroke-width="0.6"/>
+        <rect x="0" y="-4.5" width="3.5" height="3.8" fill="#FFFFFF"/>
+        <rect x="-3.5" y="-0.7" width="3.5" height="3.8" fill="#F1BF00"/>
+        <ellipse cx="0" cy="-6.2" rx="3.8" ry="1.8" fill="#AA151B" stroke="#D4AF37" stroke-width="0.8"/>
+      </g>
+    </svg>`,
+
+    // 🇩🇪 Germany (Black / Red / Gold)
+    DE: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="13.33" fill="#000000"/>
+      <rect y="13.33" width="60" height="13.34" fill="#DD0000"/>
+      <rect y="26.67" width="60" height="13.33" fill="#FFCE00"/>
+    </svg>`,
+
+    // 🇲🇽 Mexico (Green / White / Red + Coat of Arms Eagle & Cactus)
+    MX: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="20" height="40" fill="#006847"/>
+      <rect x="20" width="20" height="40" fill="#FFFFFF"/>
+      <rect x="40" width="20" height="40" fill="#CE1126"/>
+      <g transform="translate(30,20)">
+        <path d="M-5.5,3.5 Q0,7.5 5.5,3.5" fill="none" stroke="#006847" stroke-width="1.6" stroke-linecap="round"/>
+        <ellipse cx="0" cy="3" rx="3.2" ry="1.8" fill="#2E8B57"/>
+        <path d="M-4.5,-2 Q0,-6 4.5,-2 L2.5,2.5 L-2.5,2.5 Z" fill="#7A491E"/>
+        <circle cx="0" cy="-3.5" r="1.5" fill="#7A491E"/>
+      </g>
+    </svg>`,
+
+    // 🇵🇪 Peru (Red / White / Red vertical)
+    PE: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="20" height="40" fill="#D91023"/>
+      <rect x="20" width="20" height="40" fill="#FFFFFF"/>
+      <rect x="40" width="20" height="40" fill="#D91023"/>
+    </svg>`,
+
+    // 🇲🇦 Morocco (Crimson Red + Green Pentagram)
+    MA: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="40" fill="#C1272D"/>
+      <polygon fill="none" stroke="#006233" stroke-width="2.1" stroke-linejoin="miter" points="30,10.5 35.6,27.8 20.9,17.1 39.1,17.1 24.4,27.8"/>
+    </svg>`,
+
+    // 🇿🇦 South Africa (Accurate Y-pall with Red/Blue/Black/Gold/White/Green)
+    ZA: `<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+      <rect width="60" height="20" fill="#E03C31"/>
+      <rect y="20" width="60" height="20" fill="#001489"/>
+      <path d="M0,0 L26,17 L60,17 L60,23 L26,23 L0,40 Z" fill="#FFFFFF"/>
+      <path d="M0,3 L25,18.2 L60,18.2 L60,21.8 L25,21.8 L0,37 Z" fill="#007749"/>
+      <polygon points="0,0 7.5,0 28,14.5 60,14.5 60,25.5 28,25.5 7.5,40 0,40" fill="#FFFFFF"/>
+      <polygon points="0,0 4.5,0 26.5,16 60,16 60,24 26.5,24 4.5,40 0,40" fill="#007749"/>
+      <polygon points="0,5.5 19.5,20 0,34.5" fill="#FFB81C"/>
+      <polygon points="0,8.5 15.5,20 0,31.5" fill="#000000"/>
     </svg>`
   };
 
