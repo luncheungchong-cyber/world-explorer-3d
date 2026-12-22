@@ -1388,7 +1388,169 @@ html, body {
   font-size: calc(19.5px * var(--font-scale));
   line-height: 1.45;
   font-weight: 900;
+  flex: 1;
+}
+
+/* Quiz Kid Voice Toolbar & Speaker Buttons */
+.quiz-voice-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(140, 205, 255, 0.25);
+  border-radius: 14px;
+  padding: 8px 11px;
+  margin-bottom: 12px;
+}
+
+.qv-label {
+  font-size: calc(12px * var(--font-scale));
+  font-weight: 800;
+  color: var(--accent-sun);
+}
+
+.qv-lang-group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.qv-lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: #dceeff;
+  font-size: calc(11.5px * var(--font-scale));
+  font-weight: 800;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.qv-lang-btn.active {
+  background: linear-gradient(135deg, #3ac3ff, #2d7dff);
+  border-color: #8ce0ff;
+  color: #fff;
+}
+
+.qv-auto-btn {
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #cfe4ff;
+  font-size: calc(11.5px * var(--font-scale));
+  font-weight: 800;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.qv-auto-btn.active {
+  background: rgba(60, 227, 156, 0.25);
+  border-color: var(--accent-mint);
+  color: #b8ffe0;
+}
+
+.quiz-question-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
   margin-bottom: 13px;
+}
+
+.q-speak-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1.5px solid rgba(70, 200, 255, 0.55);
+  background: rgba(70, 200, 255, 0.2);
+  color: #ffffff;
+  border-radius: 13px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 800;
+  flex-shrink: 0;
+  transition: all 0.16s ease;
+}
+
+.q-speak-btn:hover {
+  background: rgba(70, 200, 255, 0.38);
+  transform: scale(1.05);
+}
+
+.q-speak-btn.speaking {
+  border-color: var(--accent-sun);
+  background: rgba(255, 213, 74, 0.32);
+  animation: speakPulse 0.7s ease-in-out infinite alternate;
+}
+
+.q-main-speak {
+  padding: 8px 13px;
+  font-size: calc(13px * var(--font-scale));
+  white-space: nowrap;
+}
+
+.q-mini-speak {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.quiz-hint-box {
+  background: rgba(255, 213, 74, 0.17);
+  border: 1.5px dashed rgba(255, 213, 74, 0.72);
+  border-radius: 14px;
+  padding: 11px 14px;
+  font-size: calc(13.5px * var(--font-scale));
+  color: #fff3b8;
+  margin-bottom: 14px;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.quiz-hint-text {
+  flex: 1;
+}
+
+.quiz-opt-wrap {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.quiz-opt-wrap .quiz-opt-btn {
+  flex: 1;
+  min-width: 0;
+}
+
+.opt-speak-btn {
+  width: 46px;
+  min-height: 46px;
+  font-size: 20px;
+  border-radius: 15px;
+}
+
+.quiz-voice-tip {
+  margin-top: 10px;
+  font-size: calc(11.5px * var(--font-scale));
+  color: #b7d7f8;
+  text-align: center;
+}
+
+.fb-body {
+  flex: 1;
 }
 
 .quiz-audio-btn {
@@ -1402,17 +1564,6 @@ html, body {
   cursor: pointer;
   margin-bottom: 12px;
   font-family: inherit;
-}
-
-.quiz-hint-box {
-  background: rgba(255, 213, 74, 0.17);
-  border: 1.5px dashed rgba(255, 213, 74, 0.72);
-  border-radius: 14px;
-  padding: 11px 14px;
-  font-size: calc(13.5px * var(--font-scale));
-  color: #fff3b8;
-  margin-bottom: 14px;
-  line-height: 1.5;
 }
 
 .quiz-options-grid {
