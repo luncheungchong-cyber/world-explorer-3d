@@ -478,6 +478,211 @@
       <!-- Cute Pink Dolphin leaping! -->
       <path d="M64,66 Q78,34 102,52 Q88,54 80,68 Z" fill="#ff9ec9"/>
       <circle cx="88" cy="48" r="1.8" fill="#222"/>
+    </svg>`,
+
+    taipeiLantern: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#1b2d63"/>
+      <!-- Taipei 101 Bamboo-style Tower -->
+      <rect x="52" y="12" width="16" height="74" fill="#46c8d6"/>
+      <polygon points="48,30 72,30 68,20 52,20" fill="#63e2eb"/>
+      <polygon points="48,46 72,46 68,36 52,36" fill="#63e2eb"/>
+      <polygon points="48,62 72,62 68,52 52,52" fill="#63e2eb"/>
+      <line x1="60" y1="4" x2="60" y2="14" stroke="#ffe169" stroke-width="2.5"/>
+      <!-- Floating Red Sky Lanterns (天燈 & 九份紅燈籠) -->
+      <ellipse cx="26" cy="34" rx="11" ry="13" fill="#ff544a"/>
+      <rect x="21" y="45" width="10" height="4" fill="#ffd24c"/>
+      <ellipse cx="94" cy="42" rx="10" ry="12" fill="#ff6b4a"/>
+      <rect x="89" y="52" width="10" height="4" fill="#ffd24c"/>
+    </svg>`,
+
+    kyotoTorii: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#ffe6d9"/>
+      <rect y="74" width="120" height="22" fill="#73bf72"/>
+      <!-- Vermilion Torii Gate (京都千本鳥居) -->
+      <path d="M18,24 Q60,16 102,24 L98,32 Q60,26 22,32 Z" fill="#e63729"/>
+      <rect x="26" y="38" width="68" height="6" fill="#e63729"/>
+      <rect x="34" y="28" width="9" height="50" fill="#d92b1e"/>
+      <rect x="77" y="28" width="9" height="50" fill="#d92b1e"/>
+      <rect x="55" y="26" width="10" height="12" fill="#222"/>
+      <!-- Autumn Maple Leaves -->
+      <circle cx="20" cy="48" r="5" fill="#ff7338"/><circle cx="102" cy="44" r="6" fill="#ff5c38"/>
+    </svg>`,
+
+    guilinKarst: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#d2f4ff"/>
+      <!-- Iconic Guilin Karst Limestone Peaks -->
+      <path d="M4,66 Q22,12 40,66 Z" fill="#46a87a"/>
+      <path d="M32,66 Q56,8 80,66 Z" fill="#3b946a"/>
+      <path d="M70,66 Q94,18 118,66 Z" fill="#52b886"/>
+      <!-- Li River & Bamboo Raft -->
+      <rect y="64" width="120" height="32" fill="#3db5d9"/>
+      <rect x="38" y="74" width="44" height="6" rx="3" fill="#c99c52"/>
+      <circle cx="58" cy="67" r="4.5" fill="#ffe0bd"/>
+      <polygon points="50,65 66,65 58,59" fill="#e6be6a"/>
+    </svg>`,
+
+    terracotta: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#f7e3c6"/>
+      <rect y="74" width="120" height="22" fill="#c99e6b"/>
+      <!-- Cute Row of 3 Terracotta Warriors (兵馬俑) -->
+      <g transform="translate(30,52)">
+        <rect x="-11" y="-2" width="22" height="28" rx="4" fill="#a87654"/>
+        <circle cy="-12" r="9" fill="#c4906c"/>
+        <rect x="-4" y="-24" width="8" height="5" rx="2" fill="#6b4a35"/>
+        <circle cx="-3" cy="-12" r="1.4" fill="#222"/><circle cx="3" cy="-12" r="1.4" fill="#222"/>
+      </g>
+      <g transform="translate(60,50)">
+        <rect x="-12" y="-2" width="24" height="30" rx="4" fill="#9c6a49"/>
+        <circle cy="-13" r="10" fill="#ba8561"/>
+        <rect x="-4" y="-26" width="8" height="6" rx="2" fill="#5e402d"/>
+        <circle cx="-3.5" cy="-13" r="1.5" fill="#222"/><circle cx="3.5" cy="-13" r="1.5" fill="#222"/>
+      </g>
+      <g transform="translate(90,52)">
+        <rect x="-11" y="-2" width="22" height="28" rx="4" fill="#a87654"/>
+        <circle cy="-12" r="9" fill="#c4906c"/>
+        <rect x="-4" y="-24" width="8" height="5" rx="2" fill="#6b4a35"/>
+        <circle cx="-3" cy="-12" r="1.4" fill="#222"/><circle cx="3" cy="-12" r="1.4" fill="#222"/>
+      </g>
+    </svg>`,
+
+    twinTowers: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#183366"/>
+      <circle cx="96" cy="18" r="7" fill="#ffe680"/>
+      <!-- Petronas Twin Towers + Skybridge -->
+      <rect x="34" y="24" width="16" height="60" rx="3" fill="#cde6f7"/>
+      <polygon points="34,24 42,8 50,24" fill="#eef8ff"/>
+      <rect x="70" y="24" width="16" height="60" rx="3" fill="#cde6f7"/>
+      <polygon points="70,24 78,8 86,24" fill="#eef8ff"/>
+      <rect x="48" y="46" width="24" height="6" fill="#ffd54a"/>
+      <rect y="80" width="120" height="16" fill="#3ba868"/>
+    </svg>`,
+
+    windmillTulip: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#bfe8ff"/>
+      <rect y="68" width="120" height="28" fill="#5ec96e"/>
+      <!-- Dutch Windmill -->
+      <polygon points="44,72 52,32 68,32 76,72" fill="#c95b3c"/>
+      <path d="M52,32 Q60,20 68,32 Z" fill="#4f3b32"/>
+      <g transform="translate(60,34)" stroke="#ffffff" stroke-width="4" stroke-linecap="round">
+        <line x1="-24" y1="-24" x2="24" y2="24"/>
+        <line x1="24" y1="-24" x2="-24" y2="24"/>
+      </g>
+      <circle cx="60" cy="34" r="4" fill="#ffd54a"/>
+      <!-- Colorful Tulips -->
+      <circle cx="22" cy="72" r="7" fill="#ff5478"/><rect x="20.5" y="78" width="3" height="12" fill="#2f8f46"/>
+      <circle cx="98" cy="72" r="7" fill="#ffd24c"/><rect x="96.5" y="78" width="3" height="12" fill="#2f8f46"/>
+    </svg>`,
+
+    santorini: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#8ad8ff"/>
+      <circle cx="96" cy="20" r="10" fill="#ffe159"/>
+      <rect y="68" width="120" height="28" fill="#0d66c2"/>
+      <!-- White Greek Cliff Houses & Iconic Blue Domes -->
+      <rect x="18" y="48" width="34" height="24" rx="2" fill="#ffffff"/>
+      <path d="M22,48 A13,13 0 0,1 48,48 Z" fill="#1778e0"/>
+      <rect x="48" y="38" width="40" height="34" rx="2" fill="#f7fbff"/>
+      <path d="M52,38 A16,16 0 0,1 84,38 Z" fill="#1778e0"/>
+      <rect x="63" y="50" width="10" height="14" rx="4" fill="#1778e0"/>
+    </svg>`,
+
+    fairyCastle: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#cce9ff"/>
+      <path d="M0,74 Q60,54 120,76 L120,96 L0,96 Z" fill="#52b86d"/>
+      <!-- Neuschwanstein Fairytale Castle -->
+      <rect x="34" y="40" width="52" height="34" fill="#ffffff" stroke="#d5e2f0" stroke-width="1.5"/>
+      <rect x="24" y="28" width="14" height="46" fill="#f5f9ff"/>
+      <polygon points="22,28 31,10 40,28" fill="#2e67c2"/>
+      <rect x="82" y="22" width="14" height="52" fill="#f5f9ff"/>
+      <polygon points="80,22 89,4 98,22" fill="#2e67c2"/>
+      <rect x="52" y="24" width="16" height="22" fill="#f5f9ff"/>
+      <polygon points="50,24 60,10 70,24" fill="#e04646"/>
+      <path d="M53,74 L53,58 Q60,50 67,58 L67,74 Z" fill="#4f6b8c"/>
+    </svg>`,
+
+    geyserIceland: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#19335c"/>
+      <!-- Volcano with gentle lava glow & Snow Cap -->
+      <polygon points="6,82 36,30 64,82" fill="#4c5c75"/>
+      <polygon points="36,30 43,42 36,39 29,42" fill="#ff6b35"/>
+      <!-- Spouting Blue Geyser Fountain -->
+      <rect y="74" width="120" height="22" fill="#52d0ff"/>
+      <path d="M84,76 Q84,30 84,18" stroke="#e0f8ff" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="76" cy="22" r="8" fill="#ffffff" opacity="0.9"/>
+      <circle cx="92" cy="24" r="7" fill="#ffffff" opacity="0.9"/>
+      <circle cx="84" cy="14" r="9" fill="#ffffff"/>
+    </svg>`,
+
+    machuLlama: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#bce8ff"/>
+      <!-- Andes Cloud Peak & Inca Ruins -->
+      <polygon points="6,86 42,20 78,86" fill="#4aa862"/>
+      <polygon points="48,86 86,28 118,86" fill="#3a8f50"/>
+      <rect x="28" y="58" width="28" height="10" rx="2" fill="#d9ccb4"/>
+      <rect x="34" y="48" width="16" height="10" rx="2" fill="#e6dac3"/>
+      <!-- Adorable Fluffy Alpaca / Llama (草泥馬) -->
+      <ellipse cx="80" cy="68" rx="14" ry="10" fill="#fff7eb"/>
+      <rect x="86" y="42" width="10" height="26" rx="5" fill="#fff7eb"/>
+      <circle cx="91" cy="42" r="8" fill="#fff7eb"/>
+      <ellipse cx="87" cy="33" rx="2.5" ry="6" fill="#fff7eb"/>
+      <ellipse cx="95" cy="33" rx="2.5" ry="6" fill="#fff7eb"/>
+      <circle cx="90" cy="41" r="1.6" fill="#222"/><circle cx="95" cy="41" r="1.6" fill="#222"/>
+      <rect x="72" y="75" width="4" height="11" fill="#e6d6c3"/>
+      <rect x="86" y="75" width="4" height="11" fill="#e6d6c3"/>
+    </svg>`,
+
+    blueTownCat: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#59b4ff"/>
+      <!-- Chefchaouen All-Blue Dreamy Moroccan Houses -->
+      <rect x="10" y="24" width="46" height="58" fill="#2e8ce6"/>
+      <path d="M22,82 L22,52 Q33,40 44,52 L44,82 Z" fill="#165ea8"/>
+      <rect x="56" y="34" width="54" height="48" fill="#46a3f5"/>
+      <rect y="78" width="120" height="18" fill="#82caff"/>
+      <!-- Cute Orange Cat sitting on Blue Steps -->
+      <ellipse cx="82" cy="70" rx="11" ry="9" fill="#ff9e44"/>
+      <circle cx="82" cy="58" r="8.5" fill="#ff9e44"/>
+      <polygon points="74,54 76,45 81,51" fill="#ff9e44"/>
+      <polygon points="90,54 88,45 83,51" fill="#ff9e44"/>
+      <circle cx="79" cy="57" r="1.6" fill="#222"/><circle cx="85" cy="57" r="1.6" fill="#222"/>
+    </svg>`,
+
+    mayaTaco: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#ffe4b5"/>
+      <rect y="72" width="120" height="24" fill="#70bd68"/>
+      <!-- Chichen Itza Mayan Stepped Pyramid -->
+      <rect x="16" y="60" width="58" height="14" fill="#d9ba8c"/>
+      <rect x="24" y="48" width="42" height="12" fill="#e3c598"/>
+      <rect x="32" y="36" width="26" height="12" fill="#edd1a6"/>
+      <rect x="39" y="26" width="12" height="10" fill="#c9a877"/>
+      <!-- Cute Green Cactus -->
+      <rect x="92" y="34" width="12" height="40" rx="6" fill="#2e9e52"/>
+      <path d="M92,52 H84 V42 M104,48 H112 V38" fill="none" stroke="#2e9e52" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="98" cy="31" r="4" fill="#ff5478"/>
+    </svg>`,
+
+    hobbitDoor: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#b8ebff"/>
+      <!-- Lush Green Hobbit Hill -->
+      <path d="M0,96 Q60,10 120,96 Z" fill="#52bd63"/>
+      <!-- Iconic Round Hobbit Door -->
+      <circle cx="60" cy="64" r="22" fill="#ffd24c" stroke="#8c5a2b" stroke-width="4"/>
+      <line x1="60" y1="42" x2="60" y2="86" stroke="#c99322" stroke-width="2"/>
+      <circle cx="60" cy="64" r="3.5" fill="#d48c1c"/>
+      <circle cx="24" cy="78" r="5" fill="#ff7aa2"/><circle cx="96" cy="78" r="5" fill="#ff9e44"/>
+    </svg>`,
+
+    sagrada: `<svg viewBox="0 0 120 96" xmlns="http://www.w3.org/2000/svg">
+      <rect width="120" height="96" rx="14" fill="#ffe6c7"/>
+      <rect y="78" width="120" height="18" fill="#63bf73"/>
+      <!-- Gaudi's Colorful Sagrada Familia Spires -->
+      <polygon points="24,78 32,20 40,78" fill="#e6a86e"/>
+      <polygon points="42,78 51,12 60,78" fill="#d99457"/>
+      <polygon points="60,78 69,12 78,78" fill="#d99457"/>
+      <polygon points="80,78 88,20 96,78" fill="#e6a86e"/>
+      <circle cx="32" cy="18" r="4" fill="#ff5478"/>
+      <circle cx="51" cy="10" r="4.5" fill="#46c8ff"/>
+      <circle cx="69" cy="10" r="4.5" fill="#ffd54a"/>
+      <circle cx="88" cy="18" r="4" fill="#3ce39c"/>
+      <rect x="34" y="54" width="52" height="24" fill="#cfa072"/>
     </svg>`
   };
 
@@ -640,6 +845,71 @@
     ],
     "mcmurdo": [
       { art: "penguinIce", title: "🔬 麥克默多南極考察站", caption: "南極最大的科學基地，出門坐雪地車和破冰船！" }
+    ],
+    "taipei": [
+      { art: "taipeiLantern", title: "🏙️ 台北 101 與平溪天燈", caption: "像竹節一樣高的摩天大樓與浪漫天燈！" },
+      { art: "dimSum", title: "🧋 夜市美食與珍珠奶茶", caption: "香甜珍珠奶茶、牛肉麵和小籠包超有名！" }
+    ],
+    "jiufen": [
+      { art: "taipeiLantern", title: "🏮 九份紅燈籠山城", caption: "層層疊疊的山坡老街亮起紅燈籠像極了動畫世界！" },
+      { art: "dimSum", title: "🍡 Q彈手工芋圓", caption: "邊吃熱呼呼芋圓邊欣賞太平洋山海美景！" }
+    ],
+    "kyoto": [
+      { art: "kyotoTorii", title: "⛩️ 伏見稻荷千本鳥居", caption: "排成橘紅色隧道的上千座古老鳥居！" },
+      { art: "fuji", title: "🏯 金閣寺與和服古街", caption: "金光閃閃的古廟與滿街古色古香木屋！" }
+    ],
+    "yangshuo": [
+      { art: "guilinKarst", title: "🛶 桂林山水甲天下", caption: "坐竹筏在青翠尖峰之間漂流像走進水墨畫！" }
+    ],
+    "xian": [
+      { art: "terracotta", title: "🗿 世界第八大奇蹟・兵馬俑", caption: "數千個表情各不相同的古代泥土陶俑武士！" },
+      { art: "greatWall", title: "🏯 古長安城牆與絲綢之路", caption: "可以在寬闊的古城牆上騎單車喔！" }
+    ],
+    "malaysia": [
+      { art: "twinTowers", title: "🏙️ 吉隆坡雙子塔", caption: "中間連著高空天橋的世界著名雙塔大樓！" },
+      { art: "elephantTemple", title: "🦧 紅毛猩猩與熱帶雨林", caption: "充滿熱帶水果、長鼻猴與美食的多元國度！" }
+    ],
+    "hallstatt": [
+      { art: "alpsChoco", title: "🏔️ 奧地利最美湖畔小鎮", caption: "《魔雪奇緣》艾倫戴爾靈感湖景與千年鹽礦滑梯！" }
+    ],
+    "netherlands": [
+      { art: "windmillTulip", title: "🌷 風車、鬱金香與木屐", caption: "全國單車比人還多，春天開滿七彩花海！" }
+    ],
+    "giethoorn": [
+      { art: "windmillTulip", title: "🚤 沒有馬路的童話羊角村", caption: "出門不開車，人人駕著小船穿過 170 多座木橋！" }
+    ],
+    "greece": [
+      { art: "santorini", title: "🏛️ 雅典衛城與奧運發源地", caption: "現代奧林匹克運動會與希臘神話的誕生地！" }
+    ],
+    "santorini": [
+      { art: "santorini", title: "💙 藍白圓頂愛琴海小鎮", caption: "建在火山懸崖上的夢幻白屋藍頂與世界最美日落！" }
+    ],
+    "iceland": [
+      { art: "geyserIceland", title: "🌋 冰與火之國・間歇泉", caption: "會定時噴出超高熱水柱的天然噴泉與冰川火山！" },
+      { art: "santaAurora", title: "🌌 夢幻北極光與藍湖溫泉", caption: "一邊泡暖暖粉藍溫泉，一邊抬頭看極光！" }
+    ],
+    "spain": [
+      { art: "sagrada", title: "⛪ 蓋了百年還沒完工的聖家堂", caption: "建築大師高第設計的童話森林大教堂！" }
+    ],
+    "fussen": [
+      { art: "fairyCastle", title: "🏰 迪士尼原型・新天鵝堡", caption: "坐落阿爾卑斯山上的白色童話夢幻城堡！" }
+    ],
+    "mexico": [
+      { art: "mayaTaco", title: "🔺 瑪雅金字塔與仙人掌", caption: "神奇的奇琴伊察古金字塔、捲餅 Taco 與萬壽菊！" }
+    ],
+    "machu-picchu": [
+      { art: "machuLlama", title: "🦙 雲端天空之城與草泥馬", caption: "藏在安第斯高山雲霧中的古老印加石城與可愛羊駝！" }
+    ],
+    "chefchaouen": [
+      { art: "blueTownCat", title: "🐱 摩洛哥藍色童話山城", caption: "整條小鎮的牆壁和樓梯都是夢幻天藍色，貓咪超愛這裏！" }
+    ],
+    "cape-town": [
+      { art: "penguinIce", title: "🐧 陽光沙灘上的非洲企鵝", caption: "在南非海灘就能看到不怕熱的可愛小企鵝搖擺走路！" },
+      { art: "safariGiraffe", title: "⛰️ 桌山纜車與好望角", caption: "山頂平平的像一張大餐桌，還能望見兩大洋交匯！" }
+    ],
+    "hobbiton": [
+      { art: "hobbitDoor", title: "🌿 圓圓門的哈比人童話村", caption: "藏在紐西蘭青翠小山丘裏的 44 座迷你童話木屋！" },
+      { art: "sheepKiwi", title: "🐑 綿羊與螢火蟲洞", caption: "到處都是毛茸茸小羊與會發藍光的地下星空洞穴！" }
     ]
   };
 
