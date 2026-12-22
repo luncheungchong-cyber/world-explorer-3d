@@ -1,9 +1,10 @@
 /**
  * quiz.js
  * Interactive Kid-Friendly World Geography Quiz Mini-Game
- * - Multiple-choice questions + Simple Hints (簡單提示) + Optional 3D Globe visual clue
- * - Covers World Records (Largest/Smallest country), HK Travel Times, Cities & Towns,
- *   Landmarks, Animals, and Trilingual Audio Listening Questions!
+ * - Full Voice Read-Aloud Support (廣東話 / 普通話 / English) for:
+ *   Question text, Hint box, EVERY individual option (A/B/C/D without selecting it!), and Answer Explanation!
+ * - Rich question bank covering World Records, HK Travel Times, Seven Continents,
+ *   Famous Landmarks, Animals, and Scenic Towns around the world!
  */
 window.QUIZ_BANK = [
   {
@@ -55,6 +56,112 @@ window.QUIZ_BANK = [
     placeId: "tokyo"
   },
   {
+    id: "q-australia-animals",
+    priority: true,
+    category: "🦘 認識大洋洲",
+    question: "澳洲最出名的兩種可愛原生動物，而且袋鼠數量比人口還要多，它們是？",
+    options: [
+      { label: "袋鼠和樹熊", sub: "Kangaroo & Koala", emoji: "🇦🇺" },
+      { label: "大熊貓和金絲猴", sub: "Giant Panda", emoji: "🇨🇳" },
+      { label: "皇帝企鵝和海豹", sub: "Emperor Penguin", emoji: "🇦🇶" },
+      { label: "長頸鹿和獅子", sub: "Giraffe & Lion", emoji: "🇰🇪" }
+    ],
+    answerIndex: 0,
+    hint: "一種會把寶寶裝在肚前育兒袋裏跳來跳去，另一種最愛抱著尤加利樹睡覺！",
+    explain: "答對了！澳洲最出名的是袋鼠、樹熊（無尾熊）、悉尼歌劇院和大堡礁！",
+    placeId: "australia"
+  },
+  {
+    id: "q-giethoorn",
+    category: "🏡 童話鄉鎮",
+    question: "荷蘭有一座沒有馬路給汽車行駛、居民出入全部坐小船穿過 170 多座木橋的小鎮，叫什麼名字？",
+    options: [
+      { label: "羊角村", sub: "Giethoorn", emoji: "🇳🇱" },
+      { label: "白川鄉", sub: "Shirakawa-go", emoji: "🇯🇵" },
+      { label: "舍夫沙萬", sub: "Chefchaouen", emoji: "🇲🇦" },
+      { label: "霍比屯小鎮", sub: "Hobbiton", emoji: "🇳🇿" }
+    ],
+    answerIndex: 0,
+    hint: "它被稱為「荷蘭綠色威尼斯」，名字跟一種可愛的農場動物的角有關！",
+    explain: "好叻呀！荷蘭羊角村沒有汽車馬路，出門全靠在清澈運河開小電動船！",
+    placeId: "giethoorn"
+  },
+  {
+    id: "q-machu-picchu",
+    category: "🦙 天空之城",
+    question: "建在秘魯安第斯高山雲霧中、被譽為「天空之城」而且有很多可愛羊駝（草泥馬）的古城是？",
+    options: [
+      { label: "馬丘比丘", sub: "Machu Picchu", emoji: "🇵🇪" },
+      { label: "聖托里尼", sub: "Santorini", emoji: "🇬🇷" },
+      { label: "九份山城", sub: "Jiufen", emoji: "🇹🇼" },
+      { label: "哈爾施塔特", sub: "Hallstatt", emoji: "🇦🇹" }
+    ],
+    answerIndex: 0,
+    hint: "它位於南美洲的秘魯，是古代印加帝國用巨石堆砌出來的神秘山城！",
+    explain: "答對了！馬丘比丘是世界新七大奇蹟之一，經常有毛茸茸的羊駝在草地吃草！",
+    placeId: "machu-picchu"
+  },
+  {
+    id: "q-neuschwanstein",
+    category: "🏰 夢幻城堡",
+    question: "迪士尼樂園「睡美人城堡」的設計靈感，來自德國阿爾卑斯山上的哪一座白色童話城堡？",
+    options: [
+      { label: "新天鵝堡", sub: "Neuschwanstein", emoji: "🇩🇪" },
+      { label: "故宮紫禁城", sub: "Forbidden City", emoji: "🇨🇳" },
+      { label: "泰姬陵", sub: "Taj Mahal", emoji: "🇮🇳" },
+      { label: "羅馬鬥獸場", sub: "Colosseum", emoji: "🇮🇹" }
+    ],
+    answerIndex: 0,
+    hint: "這座城堡的名字裏有一種雪白優雅的湖泊大鳥，就建在德國富森小鎮的山上！",
+    explain: "太聰明了！德國富森山上的新天鵝堡就是迪士尼童話城堡的原型！",
+    placeId: "fussen"
+  },
+  {
+    id: "q-santorini",
+    category: "💙 著名景點",
+    question: "以「白色小屋配藍色圓頂」和世界最美日落聞名的愛琴海火山小島「聖托里尼」位於哪個國家？",
+    options: [
+      { label: "希臘", sub: "Greece", emoji: "🇬🇷" },
+      { label: "冰島", sub: "Iceland", emoji: "🇮🇸" },
+      { label: "墨西哥", sub: "Mexico", emoji: "🇲🇽" },
+      { label: "馬來西亞", sub: "Malaysia", emoji: "🇲🇾" }
+    ],
+    answerIndex: 0,
+    hint: "這個歐洲國家同時也是古代奧林匹克運動會的發源地，首都叫雅典！",
+    explain: "滿分！聖托里尼就在希臘的愛琴海裏，藍白圓頂和火山懸崖像明信片一樣美！",
+    placeId: "santorini"
+  },
+  {
+    id: "q-iceland",
+    category: "🌋 神奇自然",
+    question: "哪個歐洲島國既有巨大冰川又有活火山和噴出熱水柱的「間歇泉」，被稱為「冰與火之國」，而且全島沒有蚊子？",
+    options: [
+      { label: "冰島", sub: "Iceland", emoji: "🇮🇸" },
+      { label: "西班牙", sub: "Spain", emoji: "🇪🇸" },
+      { label: "泰國", sub: "Thailand", emoji: "🇹🇭" },
+      { label: "肯亞", sub: "Kenya", emoji: "🇰🇪" }
+    ],
+    answerIndex: 0,
+    hint: "它的名字裏面就有一個「冰」字，首都雷克雅未克是全世界最北的首都！",
+    explain: "答對了！冰島有冰川、火山、藍湖溫泉和北極光，真是神奇的冰與火之國！",
+    placeId: "iceland"
+  },
+  {
+    id: "q-xian-terracotta",
+    category: "🗿 世界奇蹟",
+    question: "擁有超過八千個真人大小古代陶俑武士的「兵馬俑」，位於中國哪一座歷史古都？",
+    options: [
+      { label: "西安", sub: "Xi'an", emoji: "🇨🇳" },
+      { label: "上海", sub: "Shanghai", emoji: "🇨🇳" },
+      { label: "香港", sub: "Hong Kong", emoji: "🇭🇰" },
+      { label: "台北", sub: "Taipei", emoji: "🇹🇼" }
+    ],
+    answerIndex: 0,
+    hint: "這座城市是古代絲綢之路的起點，還有一座可以騎單車的大城牆！",
+    explain: "好棒！秦始皇兵馬俑就在中國西安，每個陶俑的面貌和髮型都各不相同！",
+    placeId: "xian"
+  },
+  {
     id: "q-shirakawa-go",
     category: "🏡 特色鄉鎮",
     question: "以「合掌造」斜斜的雪屋聞名、被列為世界遺產的「白川鄉」在哪個國家？",
@@ -86,7 +193,7 @@ window.QUIZ_BANK = [
   },
   {
     id: "q-taio",
-    category: "🇭🇰 認識香港",
+    category: "🏠 認識香港",
     question: "香港有一個建在水面上的棚屋漁村，被稱為「東方威尼斯」，還有機會見到中華白海豚，它是哪裏？",
     options: [
       { label: "大澳", sub: "Tai O", emoji: "🛶" },
@@ -130,19 +237,19 @@ window.QUIZ_BANK = [
     placeId: "rovaniemi"
   },
   {
-    id: "q-most-populated",
-    category: "👨‍👩‍👧‍👦 世界之最",
-    question: "以下哪個國家是目前全世界人口最多的國家（超過 14.3 億人），也是白色「泰姬陵」的所在地？",
+    id: "q-antarctica-penguin",
+    category: "🐧 七大洲探索",
+    question: "地球七大洲中最寒冷、住著成群可愛「皇帝企鵝」、不屬於任何一個國家的大陸是哪一個？",
     options: [
-      { label: "巴西", sub: "Brazil", emoji: "🇧🇷" },
-      { label: "英國", sub: "United Kingdom", emoji: "🇬🇧" },
-      { label: "印度", sub: "India", emoji: "🇮🇳" },
-      { label: "日本", sub: "Japan", emoji: "🇯🇵" }
+      { label: "北美洲", sub: "North America", emoji: "🇺🇸" },
+      { label: "歐洲", sub: "Europe", emoji: "🇫🇷" },
+      { label: "南極洲", sub: "Antarctica", emoji: "🇦🇶" },
+      { label: "非洲", sub: "Africa", emoji: "🇪🇬" }
     ],
     answerIndex: 2,
-    hint: "這個南亞大國的古人發明了數字「0」和西洋棋！",
-    explain: "好聰明！印度人口超過 14.3 億，與中國並列世界人口超級大國，泰姬陵更是世界奇蹟！",
-    placeId: "india"
+    hint: "它在地球最南端，一片白茫茫的冰雪與大冰山，只有各國科學家駐紮做研究！",
+    explain: "太棒了！南極洲是七大洲最冷的冰雪王國，住著皇帝企鵝，而且是全人類共同保護的和平科研大陸！",
+    placeId: "antarctica"
   },
   {
     id: "q-switzerland-ship",
@@ -205,82 +312,6 @@ window.QUIZ_BANK = [
     hint: "從香港坐飛機去這裏要跨過半個地球，足足要 26 小時左右！",
     explain: "太棒了！巴西是南美洲最大的國家，亞馬遜雨林裏住著金剛鸚鵡、大嘴鳥和樹懶！",
     placeId: "brazil"
-  },
-  {
-    id: "q-canada-flag",
-    category: "🍁 認識世界",
-    question: "世界上面積第二大、國旗中間有一片大紅楓葉的國家是哪一個？",
-    options: [
-      { label: "美國", sub: "United States", emoji: "🇺🇸" },
-      { label: "加拿大", sub: "Canada", emoji: "🇨🇦" },
-      { label: "俄羅斯", sub: "Russia", emoji: "🇷🇺" },
-      { label: "英國", sub: "United Kingdom", emoji: "🇬🇧" }
-    ],
-    answerIndex: 1,
-    hint: "這個北美洲國家盛產香甜的楓糖漿，有超美的班夫小鎮和尼亞加拉大瀑布！",
-    explain: "答對了！加拿大面積接近 1,000 萬平方公里，僅次於俄羅斯，是世界第二大國家！",
-    placeId: "canada"
-  },
-  {
-    id: "q-kenya-animals",
-    category: "🦒 動物王國",
-    question: "如果想看獅子、長頸鹿、斑馬和震撼的「動物大遷徙」，應該飛去哪個非洲國家？",
-    options: [
-      { label: "肯亞", sub: "Kenya", emoji: "🇰🇪" },
-      { label: "新加坡", sub: "Singapore", emoji: "🇸🇬" },
-      { label: "瑞士", sub: "Switzerland", emoji: "🇨🇭" },
-      { label: "日本", sub: "Japan", emoji: "🇯🇵" }
-    ],
-    answerIndex: 0,
-    hint: "這個國家位於非洲東部，赤道正好穿過這裏，也是《獅子王》的靈感天地！",
-    explain: "好叻呀！肯亞馬賽馬拉大草原每年都有數百萬隻野生動物大遷徙！",
-    placeId: "kenya"
-  },
-  {
-    id: "q-sydney-opera",
-    category: "⛵ 世界地標",
-    question: "擁有像白色貝殼和大帆船一樣的「歌劇院」，而且我們過冬天聖誕節時它正在過夏天的城市是？",
-    options: [
-      { label: "多倫多", sub: "Toronto", emoji: "🇨🇦" },
-      { label: "莫斯科", sub: "Moscow", emoji: "🇷🇺" },
-      { label: "悉尼", sub: "Sydney", emoji: "🇦🇺" },
-      { label: "首爾", sub: "Seoul", emoji: "🇰🇷" }
-    ],
-    answerIndex: 2,
-    hint: "它位於南半球的澳洲，從香港坐直航飛機約 9 小時就到！",
-    explain: "滿分答案！悉尼位於南半球澳洲，季節和香港剛好相反，悉尼歌劇院是舉世聞名的海港地標！",
-    placeId: "sydney"
-  },
-  {
-    id: "q-australia-animals",
-    priority: true,
-    category: "🦘 認識大洋洲",
-    question: "澳洲最出名的兩種可愛原生動物，而且袋鼠數量比人口還要多，它們是？",
-    options: [
-      { label: "袋鼠和樹熊", sub: "Kangaroo & Koala", emoji: "🇦🇺" },
-      { label: "大熊貓和金絲猴", sub: "Giant Panda", emoji: "🇨🇳" },
-      { label: "皇帝企鵝和海豹", sub: "Emperor Penguin", emoji: "🇦🇶" },
-      { label: "長頸鹿和獅子", sub: "Giraffe & Lion", emoji: "🇰🇪" }
-    ],
-    answerIndex: 0,
-    hint: "一種會把寶寶裝在肚前育兒袋裏跳來跳去，另一種最愛抱著尤加利樹睡覺！",
-    explain: "答對了！澳洲最出名的是袋鼠、樹熊（無尾熊）、悉尼歌劇院和大堡礁！",
-    placeId: "australia"
-  },
-  {
-    id: "q-antarctica-penguin",
-    category: "🐧 七大洲探索",
-    question: "地球七大洲中最寒冷、住著成群可愛「皇帝企鵝」、不屬於任何一個國家的大陸是哪一個？",
-    options: [
-      { label: "北美洲", sub: "North America", emoji: "🇺🇸" },
-      { label: "歐洲", sub: "Europe", emoji: "🇫🇷" },
-      { label: "南極洲", sub: "Antarctica", emoji: "🇦🇶" },
-      { label: "非洲", sub: "Africa", emoji: "🇪🇬" }
-    ],
-    answerIndex: 2,
-    hint: "它在地球最南端，一片白茫茫的冰雪與大冰山，只有各國科學家駐紮做研究！",
-    explain: "太棒了！南極洲是七大洲最冷的冰雪王國，住著皇帝企鵝，而且是全人類共同保護的和平科研大陸！",
-    placeId: "antarctica"
   }
 ];
 
@@ -301,6 +332,10 @@ window.QUIZ_BANK = [
       this.answered = false;
       this.totalPerRound = 8;
 
+      // Kid-friendly voice reading settings inside Quiz!
+      this.voiceLang = "zh-HK"; // zh-HK | zh-CN | en
+      this.autoRead = false;
+
       this.bindDOM();
     }
 
@@ -316,12 +351,23 @@ window.QUIZ_BANK = [
       document.getElementById("quiz-close-btn").addEventListener("click", () => this.close());
     }
 
+    speakWithHighlight(text, btnEl, overrideLang = null) {
+      const lang = overrideLang || this.voiceLang;
+      this.bodyEl.querySelectorAll(".q-speak-btn.speaking").forEach((el) => el.classList.remove("speaking"));
+      this.audio.speak(text, lang, {
+        onStart: () => {
+          if (btnEl) btnEl.classList.add("speaking");
+        },
+        onEnd: () => {
+          if (btnEl) btnEl.classList.remove("speaking");
+        }
+      });
+    }
+
     start() {
       this.audio.stop();
       this.audio.playSfx("pop");
 
-      // Always include the priority questions (including "世上最大的國家是哪一個？")
-      // then shuffle the remaining questions to make an 8-question adventure!
       const priorityQs = window.QUIZ_BANK.filter((q) => q.priority);
       const otherQs = window.QUIZ_BANK.filter((q) => !q.priority).sort(() => Math.random() - 0.5);
       this.questions = [...priorityQs, ...otherQs].slice(0, this.totalPerRound);
@@ -346,63 +392,162 @@ window.QUIZ_BANK = [
 
     renderQuestion() {
       this.answered = false;
+      this.audio.stop();
       this.globe.setHintRegion(null);
       const q = this.questions[this.currentIndex];
 
       this.scoreEl.textContent = this.score;
       this.streakEl.textContent = this.streak;
       this.progressText.textContent = `第 ${this.currentIndex + 1} / ${this.questions.length} 題`;
-      this.progressFill.style.width = `${((this.currentIndex) / this.questions.length) * 100}%`;
+      this.progressFill.style.width = `${(this.currentIndex / this.questions.length) * 100}%`;
 
       const audioBtnHtml = q.speakText
-        ? `<button class="quiz-audio-btn" id="quiz-speak-btn">🔊 按這裏聽讀音 (${q.speakLang === "en" ? "English" : "讀音"})</button>`
+        ? `<button type="button" class="quiz-audio-btn" id="quiz-speak-btn">🎧 按這裏聽英文題目讀音</button>`
         : "";
 
+      const letters = ["A", "B", "C", "D"];
       const optionsHtml = q.options
         .map(
           (opt, idx) => `
-          <button class="quiz-opt-btn" data-idx="${idx}">
-            <span class="quiz-opt-letter">${["A", "B", "C", "D"][idx]}</span>
-            <span class="quiz-opt-emoji">${window.FlagKit ? window.FlagKit.renderFlagHtml(opt.emoji, "md") : opt.emoji}</span>
-            <span class="quiz-opt-text">
-              <strong>${opt.label}</strong>
-              <small>${opt.sub}</small>
-            </span>
-          </button>`
+          <div class="quiz-opt-wrap">
+            <button type="button" class="quiz-opt-btn" data-idx="${idx}">
+              <span class="quiz-opt-letter">${letters[idx]}</span>
+              <span class="quiz-opt-emoji">${window.FlagKit ? window.FlagKit.renderFlagHtml(opt.emoji, "md") : opt.emoji}</span>
+              <span class="quiz-opt-text">
+                <strong>${opt.label}</strong>
+                <small>${opt.sub}</small>
+              </span>
+            </button>
+            <button type="button" class="q-speak-btn opt-speak-btn" data-opt-speak="${idx}" title="朗讀選項 ${letters[idx]}" aria-label="朗讀選項 ${opt.label}">🔊</button>
+          </div>`
         )
         .join("");
 
+      const hkFlag = window.FlagKit ? window.FlagKit.renderFlagHtml("🇭🇰", "sm") : "🇭🇰";
+      const cnFlag = window.FlagKit ? window.FlagKit.renderFlagHtml("🇨🇳", "sm") : "🇨🇳";
+      const gbFlag = window.FlagKit ? window.FlagKit.renderFlagHtml("🇬🇧", "sm") : "🇬🇧";
+
       this.bodyEl.innerHTML = `
+        <!-- Kid-friendly Quiz Voice Toolbar -->
+        <div class="quiz-voice-bar">
+          <span class="qv-label">🔊 朗讀語音：</span>
+          <div class="qv-lang-group">
+            <button type="button" class="qv-lang-btn ${this.voiceLang === "zh-HK" ? "active" : ""}" data-qlang="zh-HK">${hkFlag} 廣東話</button>
+            <button type="button" class="qv-lang-btn ${this.voiceLang === "zh-CN" ? "active" : ""}" data-qlang="zh-CN">${cnFlag} 普通話</button>
+            <button type="button" class="qv-lang-btn ${this.voiceLang === "en" ? "active" : ""}" data-qlang="en">${gbFlag} English</button>
+          </div>
+          <button type="button" class="qv-auto-btn ${this.autoRead ? "active" : ""}" id="quiz-auto-read-btn" title="每換一題自動讀出題目">
+            ${this.autoRead ? "🔁 自動讀題：開" : "🔇 自動讀題：關"}
+          </button>
+        </div>
+
         <div class="quiz-cat-row">
           <span class="quiz-cat-badge">${q.category}</span>
-          <button class="quiz-hint-btn" id="quiz-hint-btn">💡 睇簡單提示</button>
+          <button type="button" class="quiz-hint-btn" id="quiz-hint-btn">💡 睇簡單提示</button>
         </div>
-        <h3 class="quiz-question-title">${q.question}</h3>
+
+        <!-- Question Title + Dedicated Speak Button -->
+        <div class="quiz-question-row">
+          <h3 class="quiz-question-title">${q.question}</h3>
+          <button type="button" class="q-speak-btn q-main-speak" id="quiz-read-question-btn" title="朗讀題目給小朋友聽" aria-label="朗讀題目">
+            🔊 <span>讀題目</span>
+          </button>
+        </div>
+
         ${audioBtnHtml}
+
+        <!-- Hint Box + Dedicated Speak Hint Button -->
         <div class="quiz-hint-box hidden" id="quiz-hint-box">
-          <span>💡 <strong>小提示：</strong>${q.hint}</span>
+          <span class="quiz-hint-text">💡 <strong>小提示：</strong>${q.hint}</span>
+          <button type="button" class="q-speak-btn q-mini-speak" id="quiz-read-hint-btn" title="朗讀提示" aria-label="朗讀提示">🔊</button>
         </div>
+
+        <!-- Options Grid (each option has its own independent 🔊 speaker button!) -->
         <div class="quiz-options-grid">
           ${optionsHtml}
         </div>
+        <div class="quiz-voice-tip">💡 唔識讀啲字？按問題或每個答案右邊嘅 <strong>🔊 喇叭仔</strong> 就可以聽讀音！</div>
+
         <div class="quiz-feedback hidden" id="quiz-feedback"></div>
         <div class="quiz-next-row hidden" id="quiz-next-row">
-          <button class="quiz-next-btn" id="quiz-next-btn">
+          <button type="button" class="quiz-next-btn" id="quiz-next-btn">
             ${this.currentIndex + 1 < this.questions.length ? "下一題 ➡️" : "睇成績頒獎 🏆"}
           </button>
         </div>
       `;
 
-      // Bind audio listening button if present
+      // Voice language switcher
+      this.bodyEl.querySelectorAll(".qv-lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          this.voiceLang = btn.dataset.qlang;
+          this.audio.playSfx("pop");
+          this.bodyEl.querySelectorAll(".qv-lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        });
+      });
+
+      // Auto-read toggle
+      const autoBtn = document.getElementById("quiz-auto-read-btn");
+      autoBtn.addEventListener("click", () => {
+        this.autoRead = !this.autoRead;
+        autoBtn.classList.toggle("active", this.autoRead);
+        autoBtn.textContent = this.autoRead ? "🔁 自動讀題：開" : "🔇 自動讀題：關";
+        if (this.autoRead) {
+          this.speakWithHighlight(q.question, document.getElementById("quiz-read-question-btn"));
+        } else {
+          this.audio.stop();
+        }
+      });
+
+      // Read Question button
+      const readQBtn = document.getElementById("quiz-read-question-btn");
+      readQBtn.addEventListener("click", () => {
+        // When English is selected, still read Cantonese/Chinese question clearly if no English question text,
+        // or read with chosen voice cleanly
+        const readLang = this.voiceLang === "en" ? "zh-HK" : this.voiceLang;
+        this.speakWithHighlight(q.question, readQBtn, readLang);
+      });
+
+      // Read Hint button
+      const readHintBtn = document.getElementById("quiz-read-hint-btn");
+      readHintBtn.addEventListener("click", () => {
+        const readLang = this.voiceLang === "en" ? "zh-HK" : this.voiceLang;
+        this.speakWithHighlight(q.hint, readHintBtn, readLang);
+      });
+
+      // Independent Read Option buttons (DOES NOT submit answer!)
+      this.bodyEl.querySelectorAll(".opt-speak-btn").forEach((sbtn) => {
+        sbtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const idx = Number(sbtn.dataset.optSpeak);
+          const opt = q.options[idx];
+          if (!opt) return;
+          if (this.voiceLang === "en") {
+            this.speakWithHighlight(`${letters[idx]}, ${opt.sub || opt.label}`, sbtn, "en");
+          } else {
+            this.speakWithHighlight(`選項 ${letters[idx]}，${opt.label}`, sbtn, this.voiceLang);
+          }
+        });
+      });
+
+      // Listening challenge special button
       const speakBtn = document.getElementById("quiz-speak-btn");
       if (speakBtn) {
         speakBtn.addEventListener("click", () => {
           this.audio.speak(q.speakText, q.speakLang || "en");
         });
+      }
+
+      // Auto-read on question start if enabled
+      if (this.autoRead) {
+        setTimeout(() => {
+          const readLang = this.voiceLang === "en" ? "zh-HK" : this.voiceLang;
+          this.speakWithHighlight(q.question, readQBtn, readLang);
+        }, 250);
+      } else if (q.speakText) {
         setTimeout(() => this.audio.speak(q.speakText, q.speakLang || "en"), 250);
       }
 
-      // Bind hint button (shows simple text hint + subtly spins 3D globe toward the continent)
+      // Hint toggle button
       const hintBtn = document.getElementById("quiz-hint-btn");
       const hintBox = document.getElementById("quiz-hint-box");
       hintBtn.addEventListener("click", () => {
@@ -413,7 +558,6 @@ window.QUIZ_BANK = [
           hintBtn.textContent = "💡 已顯示提示";
           hintBtn.disabled = true;
 
-          // Subtle regional spin clue on 3D globe
           const target = this.placesById.get(q.placeId);
           if (target) {
             this.globe.flyTo(target.lat, target.lon, 3.6, 850);
@@ -422,7 +566,7 @@ window.QUIZ_BANK = [
         }
       });
 
-      // Bind multiple-choice buttons
+      // Answer selection buttons
       this.bodyEl.querySelectorAll(".quiz-opt-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
           if (this.answered) return;
@@ -431,6 +575,7 @@ window.QUIZ_BANK = [
       });
 
       document.getElementById("quiz-next-btn").addEventListener("click", () => {
+        this.audio.stop();
         this.currentIndex++;
         if (this.currentIndex < this.questions.length) {
           this.renderQuestion();
@@ -442,6 +587,7 @@ window.QUIZ_BANK = [
 
     handleAnswer(selectedIdx) {
       this.answered = true;
+      this.audio.stop();
       const q = this.questions[this.currentIndex];
       const isCorrect = selectedIdx === q.answerIndex;
       const btns = this.bodyEl.querySelectorAll(".quiz-opt-btn");
@@ -455,6 +601,10 @@ window.QUIZ_BANK = [
       const feedbackEl = document.getElementById("quiz-feedback");
       feedbackEl.classList.remove("hidden");
 
+      const speakFeedbackText = isCorrect
+        ? `好叻呀！答啱了！${q.explain}`
+        : `差少少咋！正確答案係 ${q.options[q.answerIndex].label}。${q.explain}`;
+
       if (isCorrect) {
         this.score += 10;
         this.streak++;
@@ -462,19 +612,40 @@ window.QUIZ_BANK = [
         this.audio.playSfx("correct");
         this.launchConfetti(28);
         feedbackEl.className = "quiz-feedback is-correct";
-        feedbackEl.innerHTML = `<span class="fb-icon">🎉</span><div><strong>好叻呀！答啱了 (+10 ⭐)</strong><p>${q.explain}</p></div>`;
+        feedbackEl.innerHTML = `
+          <span class="fb-icon">🎉</span>
+          <div class="fb-body">
+            <strong>好叻呀！答啱了 (+10 ⭐)</strong>
+            <p>${q.explain}</p>
+          </div>
+          <button type="button" class="q-speak-btn q-mini-speak" id="quiz-read-fb-btn" title="朗讀講解" aria-label="朗讀講解">🔊</button>
+        `;
       } else {
         this.streak = 0;
         this.audio.playSfx("wrong");
         feedbackEl.className = "quiz-feedback is-wrong";
-        feedbackEl.innerHTML = `<span class="fb-icon">💡</span><div><strong>差少少咋！正確答案係「${q.options[q.answerIndex].label}」</strong><p>${q.explain}</p></div>`;
+        feedbackEl.innerHTML = `
+          <span class="fb-icon">💡</span>
+          <div class="fb-body">
+            <strong>差少少咋！正確答案係「${q.options[q.answerIndex].label}」</strong>
+            <p>${q.explain}</p>
+          </div>
+          <button type="button" class="q-speak-btn q-mini-speak" id="quiz-read-fb-btn" title="朗讀講解" aria-label="朗讀講解">🔊</button>
+        `;
+      }
+
+      const fbSpeakBtn = document.getElementById("quiz-read-fb-btn");
+      if (fbSpeakBtn) {
+        fbSpeakBtn.addEventListener("click", () => {
+          const readLang = this.voiceLang === "en" ? "zh-HK" : this.voiceLang;
+          this.speakWithHighlight(speakFeedbackText, fbSpeakBtn, readLang);
+        });
       }
 
       this.scoreEl.textContent = this.score;
       this.streakEl.textContent = this.streak;
       this.progressFill.style.width = `${((this.currentIndex + 1) / this.questions.length) * 100}%`;
 
-      // Fly the 3D globe smoothly right to the answer location!
       const target = this.placesById.get(q.placeId);
       if (target) {
         this.globe.setHintRegion(null);
@@ -518,8 +689,8 @@ window.QUIZ_BANK = [
             <div class="rstat"><strong>💡 ${this.hintUsedCount}</strong><span>使用提示</span></div>
           </div>
           <div class="result-actions">
-            <button class="quiz-next-btn" id="quiz-replay-btn">🔄 再玩一次</button>
-            <button class="quiz-secondary-btn" id="quiz-back-globe-btn">🌍 繼續探索 3D 地球</button>
+            <button type="button" class="quiz-next-btn" id="quiz-replay-btn">🔄 再玩一次</button>
+            <button type="button" class="quiz-secondary-btn" id="quiz-back-globe-btn">🌍 繼續探索 3D 地球</button>
           </div>
         </div>
       `;
