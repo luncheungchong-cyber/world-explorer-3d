@@ -15,12 +15,12 @@
 
   // Seven Continents Primary Metadata (七大洲作最開初的分類!)
   const SEVEN_CONTINENTS = [
-    { id: "亞洲", name: "亞洲", en: "Asia", emoji: "🐼", art: "panda", lat: 30, lon: 112, dist: 2.85, desc: "香港、中國、日本、韓國、泰國、印度..." },
-    { id: "歐洲", name: "歐洲", en: "Europe", emoji: "🏰", art: "eiffel", lat: 49, lon: 14, dist: 2.75, desc: "英國、法國、瑞士、意大利、俄羅斯、聖誕老人村..." },
-    { id: "北美洲", name: "北美洲", en: "North America", emoji: "🗽", art: "libertyRocket", lat: 46, lon: -100, dist: 2.9, desc: "美國、加拿大、紐約、三藩市、班夫小鎮..." },
-    { id: "南美洲", name: "南美洲", en: "South America", emoji: "🦜", art: "toucanSoccer", lat: -16, lon: -56, dist: 2.85, desc: "巴西、里約熱內盧、亞馬遜熱帶雨林..." },
-    { id: "非洲", name: "非洲", en: "Africa", emoji: "🦒", art: "safariGiraffe", lat: 12, lon: 30, dist: 2.85, desc: "埃及金字塔、開羅、肯亞野生動物大草原..." },
-    { id: "大洋洲", name: "大洋洲", en: "Oceania", emoji: "🦘", art: "kangaroo", lat: -28, lon: 144, dist: 2.8, desc: "澳洲袋鼠樹熊、悉尼歌劇院、紐西蘭皇后鎮..." },
+    { id: "亞洲", name: "亞洲", en: "Asia", emoji: "🐼", art: "panda", lat: 30, lon: 112, dist: 2.85, desc: "香港、台北九份、西安桂林、京都、馬來西亞..." },
+    { id: "歐洲", name: "歐洲", en: "Europe", emoji: "🏰", art: "eiffel", lat: 50, lon: 12, dist: 2.75, desc: "羊角村、聖托里尼、新天鵝堡、冰島、哈爾施塔特..." },
+    { id: "北美洲", name: "北美洲", en: "North America", emoji: "🗽", art: "libertyRocket", lat: 40, lon: -98, dist: 2.95, desc: "美國、加拿大、墨西哥瑪雅金字塔、班夫小鎮..." },
+    { id: "南美洲", name: "南美洲", en: "South America", emoji: "🦜", art: "toucanSoccer", lat: -15, lon: -60, dist: 2.85, desc: "巴西亞馬遜、秘魯馬丘比丘天空之城與羊駝..." },
+    { id: "非洲", name: "非洲", en: "Africa", emoji: "🦒", art: "safariGiraffe", lat: 4, lon: 20, dist: 3.0, desc: "埃及金字塔、摩洛哥藍色山城、南非企鵝海灘..." },
+    { id: "大洋洲", name: "大洋洲", en: "Oceania", emoji: "🦘", art: "kangaroo", lat: -29, lon: 148, dist: 2.8, desc: "澳洲袋鼠樹熊、悉尼、紐西蘭霍比屯與皇后鎮..." },
     { id: "南極洲", name: "南極洲", en: "Antarctica", emoji: "🐧", art: "penguinIce", lat: -74, lon: 40, dist: 2.85, desc: "皇帝企鵝、巨大冰山與麥克默多科研站！" }
   ];
 
@@ -30,39 +30,51 @@
       { placeId: "australia", art: "kangaroo", title: "🦘 袋鼠媽媽與寶寶", caption: "澳洲袋鼠數量比人口還多！" },
       { placeId: "australia", art: "koala", title: "🐨 愛睡覺的樹熊", caption: "每天抱著澳洲尤加利樹睡 18 小時！" },
       { placeId: "china", art: "panda", title: "🐼 國寶大熊貓", caption: "中國獨有的可愛黑白圓滾滾國寶！" },
+      { placeId: "machu-picchu", art: "machuLlama", title: "🦙 秘魯羊駝（草泥馬）", caption: "在雲端古城草地上漫步的毛茸茸羊駝！" },
+      { placeId: "cape-town", art: "penguinIce", title: "🐧 南非陽光海灘企鵝", caption: "在開普敦溫暖沙灘曬太陽的非洲小企鵝！" },
       { placeId: "antarctica", art: "penguinIce", title: "🐧 南極皇帝企鵝", caption: "不怕零下幾十度的冰雪紳士！" },
+      { placeId: "chefchaouen", art: "blueTownCat", title: "🐱 摩洛哥藍城貓咪", caption: "愛在天藍色樓梯上睡懶覺的小貓咪！" },
       { placeId: "kenya", art: "safariGiraffe", title: "🦒 非洲長頸鹿與獅子", caption: "肯亞大草原上看壯觀動物大遷徙！" },
       { placeId: "tai-o", art: "dolphinVillage", title: "🐬 香港中華白海豚", caption: "在大澳坐小船有機會遇見粉紅海豚！" },
       { placeId: "brazil", art: "toucanSoccer", title: "🦜 亞馬遜大嘴鳥", caption: "巴西熱帶雨林裏色彩鮮艷的巨嘴鳥！" },
       { placeId: "queenstown", art: "sheepKiwi", title: "🐑 紐西蘭綿羊與奇異鳥", caption: "綿羊比人還多，還有可愛奇異鳥！" },
-      { placeId: "thailand", art: "elephantTemple", title: "🐘 泰國微笑大象", caption: "溫柔聰明的泰國國寶大象！" },
-      { placeId: "canada", art: "mapleMoose", title: "🦌 加拿大野生麋鹿", caption: "洛磯山脈森林裏長著大鹿角的麋鹿！" }
+      { placeId: "malaysia", art: "elephantTemple", title: "🦧 馬來西亞紅毛猩猩", caption: "住在婆羅洲熱帶雨林的聰明大猩猩！" }
     ],
     wonders: [
+      { placeId: "fussen", art: "fairyCastle", title: "🏰 德國新天鵝堡", caption: "迪士尼睡美人城堡的真實夢幻原型！" },
+      { placeId: "machu-picchu", art: "machuLlama", title: "⛰️ 秘魯馬丘比丘", caption: "藏在雲端安第斯山頂的印加天空之城！" },
+      { placeId: "xian", art: "terracotta", title: "🗿 西安秦始皇兵馬俑", caption: "八千個真人大小、長相各異的古代陶俑！" },
+      { placeId: "spain", art: "sagrada", title: "⛪ 西班牙聖家堂", caption: "蓋了超過 140 年的彩色童話大教堂！" },
+      { placeId: "mexico", art: "mayaTaco", title: "🔺 墨西哥瑪雅金字塔", caption: "拍手會發出小鳥回音的古老階梯金字塔！" },
+      { placeId: "iceland", art: "geyserIceland", title: "🌋 冰島火山與間歇泉", caption: "會噴出幾十米熱水柱的冰與火之國！" },
+      { placeId: "kyoto", art: "kyotoTorii", title: "⛩️ 京都千本鳥居", caption: "超過一萬座橘紅色鳥居排成的山林隧道！" },
       { placeId: "china", art: "greatWall", title: "🏯 中國萬里長城", caption: "綿延二萬公里的古代超級城牆！" },
       { placeId: "egypt", art: "pyramidCamel", title: "🔺 埃及大金字塔", caption: "屹立超過四千五百年的沙漠奇蹟！" },
       { placeId: "sydney", art: "operaHouse", title: "⛵ 悉尼歌劇院", caption: "像白色貝殼和大帆船的海港建築！" },
       { placeId: "paris", art: "eiffel", title: "🗼 巴黎艾菲爾鐵塔", caption: "法國地標，夏天還會受熱長高呢！" },
-      { placeId: "japan", art: "fuji", title: "🗻 日本富士山", caption: "戴著白雪帽的圓錐形火山聖山！" },
-      { placeId: "india", art: "tajMahal", title: "🕌 印度白色泰姬陵", caption: "純白大理石打造的夢幻宮殿！" },
-      { placeId: "usa", art: "libertyRocket", title: "🗽 自由女神與太空火箭", caption: "紐約火炬雕像與 NASA 太空發射！" },
-      { placeId: "hong-kong", art: "hkHarbour", title: "🚢 香港維多利亞港", caption: "世界三大夜景與百年天星小輪！" }
+      { placeId: "malaysia", art: "twinTowers", title: "🏙️ 吉隆坡雙子塔", caption: "連著高空天橋的世界著名雙子摩天樓！" }
     ],
     food: [
       { placeId: "hong-kong", art: "dimSum", title: "🥟 香港一盅兩件點心", caption: "蝦餃、燒賣、叉燒包與流沙包！" },
+      { placeId: "taipei", art: "taipeiLantern", title: "🧋 台灣珍珠奶茶與芋圓", caption: "好喝的珍珠奶茶和九份 Q 彈手工芋圓！" },
       { placeId: "japan", art: "sushiTrain", title: "🍣 日本新鮮壽司", caption: "三文魚壽司、拉麵與迴轉壽司！" },
       { placeId: "italy", art: "pizzaTower", title: "🍕 意大利薄餅與雪糕", caption: "Pizza、意粉和超滑 Gelato 的故鄉！" },
+      { placeId: "mexico", art: "mayaTaco", title: "🌮 墨西哥捲餅與朱古力", caption: "香脆 Taco 與朱古力最早的故鄉！" },
       { placeId: "france", art: "eiffel", title: "🥐 法國牛角包與馬卡龍", caption: "香噴噴酥脆牛角包和七彩小圓餅！" },
       { placeId: "switzerland", art: "alpsChoco", title: "🍫 瑞士朱古力與芝士", caption: "雪山國度出產最香滑的朱古力！" },
       { placeId: "canada", art: "mapleMoose", title: "🍁 加拿大香甜楓糖漿", caption: "淋在熱鬆餅上吃的天然楓樹糖漿！" }
     ],
     towns: [
+      { placeId: "giethoorn", art: "windmillTulip", title: "🚤 荷蘭・羊角村", caption: "沒有汽車馬路，出門全靠坐小船的童話村！" },
+      { placeId: "santorini", art: "santorini", title: "💙 希臘・聖托里尼", caption: "愛琴海懸崖上的藍頂白屋與最美日落！" },
+      { placeId: "hallstatt", art: "alpsChoco", title: "🏔️ 奧地利・哈爾施塔特", caption: "《魔雪奇緣》靈感湖畔鎮與鹽礦滑梯！" },
+      { placeId: "chefchaouen", art: "blueTownCat", title: "🐱 摩洛哥・舍夫沙萬", caption: "整座山城漆滿夢幻天藍色的貓咪小鎮！" },
+      { placeId: "hobbiton", art: "hobbitDoor", title: "🌿 紐西蘭・霍比屯", caption: "藏在綠山坡裏 44 間圓圓門哈比人小屋！" },
+      { placeId: "jiufen", art: "taipeiLantern", title: "🏮 台灣・九份山城", caption: "傍晚點亮成排紅燈籠的山海懷舊老街！" },
+      { placeId: "yangshuo", art: "guilinKarst", title: "🛶 中國・桂林陽朔", caption: "坐竹筏漂流山水甲天下的水墨畫小鎮！" },
       { placeId: "tai-o", art: "dolphinVillage", title: "🏡 香港・大澳水鄉", caption: "建在水面上的東方威尼斯棚屋漁村！" },
       { placeId: "shirakawa-go", art: "snowHouse", title: "⛄ 日本・白川鄉", caption: "屋頂斜斜像薑餅屋的合掌造雪村！" },
-      { placeId: "rovaniemi", art: "santaAurora", title: "🎅 芬蘭・聖誕老人村", caption: "北極圈寄聖誕信、看極光坐馴鹿雪橇！" },
-      { placeId: "grindelwald", art: "alpsChoco", title: "🚡 瑞士・格林德瓦", caption: "少女峰山腳下如畫的夢幻草坡小鎮！" },
-      { placeId: "banff", art: "alpsChoco", title: "🦌 加拿大・班夫小鎮", caption: "寶石藍冰川湖與雪山國家公園小鎮！" },
-      { placeId: "mcmurdo", art: "penguinIce", title: "🔬 南極・麥克默多站", caption: "科學家坐巨型紅色雪地車的冰雪小鎮！" }
+      { placeId: "rovaniemi", art: "santaAurora", title: "🎅 芬蘭・聖誕老人村", caption: "北極圈寄聖誕信、看極光坐馴鹿雪橇！" }
     ]
   };
 
